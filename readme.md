@@ -1,5 +1,1 @@
-# Pixelated Proxies
-An automated pixelated proxy generator using scryfall API to create Magic The Gathering proxies.
-
-## Example
-<img src="Example.png" width="500" />
+# [MOVED TO CODEBURG](https://codeberg.org/LostQuasar/Pixelated-Proxies)
